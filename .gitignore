@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/*.db
+data/backups/
+data/imports/
+data/exports/
+.streamlit/secrets.toml
